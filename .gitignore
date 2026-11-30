@@ -1,0 +1,13 @@
+# STM32CubeIDE build outputs
+Debug/
+Release/
+**/Debug/
+**/Release/
+.settings/cdt-index.zip
+# macOS
+.DS_Store
+**/.DS_Store
+._*
+__MACOSX/
+# Eclipse local workspace metadata
+.metadata/
