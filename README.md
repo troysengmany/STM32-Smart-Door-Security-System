@@ -65,6 +65,5 @@ Troy Sengmany, Marcus Perkins, Khalid Abid, and Daisy De Lara.
 3. Select the repository directory containing `.project` and the `.ioc` file.
 4. Build the project, connect the Nucleo board via its ST-LINK USB connection, and flash the firmware.
 5. Connect the peripherals according to the pin map and use a serial terminal at 38400 baud (8N1).
-6. Verify servo movement with the horn disconnected from the latch before testing mechanical motion. With the latch attached, keep the door closed and the mechanism clear during power-up and reset.
+6. Verify servo movement with the stopper disconnected from the latch before testing mechanical motion. With the latch attached, keep the door closed and the mechanism clear during power-up and reset.
 
-Third-party ST and CMSIS files retain their included license notices.
